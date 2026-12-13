@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_authenticated/dashboard")({
   component: Dashboard,
 });
 
-export const fmtDates = (s: string | null, e: string | null) =>
+const fmtDates = (s: string | null, e: string | null) =>
   s ? `${format(parseISO(s), "MMM d")}${e ? ` – ${format(parseISO(e), "MMM d, yyyy")}` : ""}` : "Dates TBD";
 
 function Dashboard() {
